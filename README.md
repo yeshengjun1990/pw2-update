@@ -2,7 +2,7 @@
 
 Version: 2.0.2
 Package: Slim Cumulative Update over PWorld2-v2.0.0-win64-full (PW2P + PW2C, runtime=2, resPatch=True)
-BuiltAt: 2026-12-11 00:20:23 +08:00
+BuiltAt: 2026-12-11 00:21:44 +08:00
 Notes:
 1 增加女妖兽
 2 bug修复
