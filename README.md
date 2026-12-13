@@ -1,8 +1,8 @@
 # PWorld 更新信息
 
-Version: 2.0.6
-Package: Slim Cumulative Update over PWorld2-v2.0.0-win64-full (PW2P + PW2C, runtime=4, resPatch=True)
-BuiltAt: 2026-12-13 01:43:01 +08:00
+Version: 2.0.7
+Package: Slim Cumulative Update over PWorld2-v2.0.6-win64-full (PW2P + PW2C, runtime=2, resPatch=True)
+BuiltAt: 2026-12-13 21:40:29 +08:00
 Notes:
 （本次更新没有说明）
 
